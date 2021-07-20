@@ -5,10 +5,14 @@ The purpose of this tutorial is to show example code that sends a message to Sla
 - [Sending a text message](#message)
 - [Sending a block message](#block-message)
 
+---
+
 ## Prerequisites
 - route1io_connectors installed
 - Credentials 
   - Slack Webhook (see how to set one up [here](https://api.slack.com/messaging/webhooks))
+
+---
 
 ## Importing the connector <a name="import"></a>
 
@@ -17,6 +21,8 @@ All Slack connectors can be found in the [`route1io_connectors.slack`](https://g
 ```python
 from route1io_connectors import slack
 ```
+
+---
 
 ## Sending a text message <a name="message"></a>
 
@@ -32,6 +38,8 @@ slack.slack_message(
     webhook="https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
 )
 ```
+
+---
 
 ## Sending a block message <a name="block-message"></a>
 
