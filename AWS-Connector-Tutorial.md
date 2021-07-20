@@ -7,12 +7,16 @@ The purpose of this tutorial is to show example code that downloads and uploads 
 - [Downloading remote file from S3](#download)
 - [Full example](#example)
 
+---
+
 ## Prerequisites
 - route1io_connectors installed
 - Credentials 
   - AWS Access Key ID
   - AWS Secret Access Key 
   - Default region
+
+---
 
 ## Importing the connector <a name="import"></a>
 
@@ -21,6 +25,8 @@ All AWS connectors can be found in the [`route1io_connectors.aws`](https://githu
 ```python
 from route1io_connectors import aws
 ```
+
+---
 
 ## Connecting to S3 with credentials <a name="connect"></a>
 
@@ -36,6 +42,8 @@ s3 = aws.connect_to_S3(
     region_name=REGION_NAME
 )
 ```
+
+---
 
 ## Uploading local file to S3 <a name="upload"></a>
 
@@ -58,6 +66,8 @@ aws.upload_to_S3(
 )
 ```
 
+---
+
 ## Downloading remote file from S3 <a name="download"></a>
 
 With our `s3` connection, we're also able to easily download a remote file from an S3 bucket to our local machine.
@@ -78,6 +88,8 @@ aws.download_from_S3(
     local_fpath="tmp/local_file.csv",
 )
 ```
+
+---
 
 ## Full example <a name="example"></a>
 
