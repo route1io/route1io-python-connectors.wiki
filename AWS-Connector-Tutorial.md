@@ -1,6 +1,10 @@
 The purpose of this tutorial is to show example code that downloads and uploads files to an AWS S3 bucket using the connectors provided by route1.io.
 
 ## Table of Contents
+- [Importing the connector](#import)
+- [Connecting to S3 with credentials](#connect)
+- [Uploading local file to S3](#upload)
+- [Downloading remote file from S3](#download)
 - [Full example](#example)
 
 ## Prerequisites
@@ -10,7 +14,7 @@ The purpose of this tutorial is to show example code that downloads and uploads 
   - AWS Secret Access Key 
   - Default region
 
-## Importing the connector 
+## Importing the connector <a name="import"></a>
 
 All AWS connectors can be found in the `route1io_connectors.aws` module
 
@@ -18,7 +22,7 @@ All AWS connectors can be found in the `route1io_connectors.aws` module
 from route1io_connectors import aws
 ```
 
-## Connecting to S3 with credentials
+## Connecting to S3 with credentials <a name="connect"></a>
 
 Before we can interact with S3 via Python we have to use our credentials to create a connection
 
@@ -33,7 +37,7 @@ s3 = aws.connect_to_S3(
 )
 ```
 
-## Uploading local file to S3
+## Uploading local file to S3 <a name="upload"></a>
 
 With our `s3` connection, we're now able to easily upload a local file to an S3 bucket.
 
@@ -54,7 +58,7 @@ aws.upload_to_S3(
 )
 ```
 
-## Downloading local file from S3
+## Downloading remote file from S3 <a name="download"></a>
 
 With our `s3` connection, we're also able to easily download a remote file from an S3 bucket to our local machine.
 
