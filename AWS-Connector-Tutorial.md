@@ -16,7 +16,7 @@ The purpose of this tutorial is to show example code that downloads and uploads 
 
 ## Importing the connector <a name="import"></a>
 
-All AWS connectors can be found in the `route1io_connectors.aws` module
+All AWS connectors can be found in the [`route1io_connectors.aws`](https://github.com/route1io/route1io-python-connectors/blob/main/route1io_connectors/aws.py) module
 
 ```python
 from route1io_connectors import aws
